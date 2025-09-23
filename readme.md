@@ -37,3 +37,29 @@ en apuestas deportivas mediante técnicas de Fast Prompting.
    - Modelos de clasificación/regresión para resultados deportivos.
    - Simulaciones tipo Monte Carlo para escenarios posibles.
 5. **Comparación de resultados:** Medición de precisión entre predicciones básicas y predicciones potenciadas con IA.
+
+## ⚙️ Herramientas y tecnologías
+
+- **Gemini 2.0 Flash**: modelo generativo de texto de Google.
+- **NightCafe Creator**: herramienta gratuita para generación de imágenes por texto.
+- **Jupyter Notebook**: entorno de desarrollo interactivo.
+- **Técnicas de Fast Prompting**:
+  - Role prompting (definir el rol del modelo como analista deportivo).
+  - Instruction tuning (estructura clara de tareas).
+
+## 🖼️ Prompt de imagen
+
+> "An infographic showing two soccer teams with stats: Team A has 60% possession, 8 shots, 1.5 average goals. Team B has 40% possession, 5 shots, 0.9 average goals. Highlight Team A as favorite."
+
+La imagen generada fue incorporada en el notebook y en este repositorio como complemento visual de la predicción.
+
+## 📊 Resultados
+
+- El prompt básico genera una respuesta general sin recomendaciones específicas.
+- El prompt optimizado con Fast Prompting ofrece predicción, recomendación de apuesta y justificación detallada.
+- La imagen generada refuerza visualmente la interpretación de los datos.
+- Se logró reducir la cantidad de consultas necesarias, manteniendo eficiencia y claridad.
+
+## ✅ Conclusiones
+
+Se logró demostrar que el diseño del prompt influye directamente en la calidad de la respuesta. Las técnicas de Fast Prompting permiten obtener predicciones más útiles, justificadas y rentables. La combinación de texto e imagen mejora la experiencia del usuario y facilita la toma de decisiones.
